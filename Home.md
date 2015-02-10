@@ -2,5 +2,6 @@ Cross compile zeromq:
 
 ##ZMQ##
 ```
-yum install epel-release
+sudo yum install epel-release
+sudo yum install mingw64*
 ```
